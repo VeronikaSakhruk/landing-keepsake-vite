@@ -1,4 +1,6 @@
-# Keepsake — Landing Page
+# Keepsake — Landing 
+
+Demo: [https://veronikasakhruk.github.io/landing-keepsake-vite/](https://veronikasakhruk.github.io/landing-keepsake-vite/)
 ---
 
 ## Вимоги до середовища та команди запуску
