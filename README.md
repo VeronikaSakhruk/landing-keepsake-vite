@@ -1,4 +1,4 @@
-# Keepsake — Landing 
+# Keepsake — Landing
 
 Demo: [https://veronikasakhruk.github.io/landing-keepsake-vite/](https://veronikasakhruk.github.io/landing-keepsake-vite/)
 ---
